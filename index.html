@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="C6GaXPLH51e0CngfwSJxFO7B4AgKZebpruzKNk3wKL0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>हिंदी आवेदन पत्र बनाएं — Chhutti, Bank, School Application Free</title>
+<meta name="description" content="Hindi me application letter free banayein: chhutti ke liye, bank ke liye, principal ko, naukri ke liye. Naam bharo, taiyaar application copy ya print karo.">
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f6f8fb;color:#16233a}
+header{background:#0f2040;color:#fff;padding:26px 16px;text-align:center}header h1{margin:0 0 8px;font-size:26px}header p{margin:0;color:#c7d4ea}
+main{max-width:760px;margin:0 auto;padding:16px}.card{background:#fff;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+label{font-weight:700;display:block;margin:12px 0 6px}input,select{width:100%;padding:12px;border:1px solid #ccd6e4;border-radius:10px;font-size:16px}
+button{background:#16a34a;color:#fff;border:0;border-radius:10px;padding:14px 22px;font-size:17px;cursor:pointer;width:100%;margin-top:16px}
+button.alt{background:#0f2040}
+#out{white-space:pre-wrap;background:#fffdf5;border:1px solid #e5ddc0;border-radius:10px;padding:18px;line-height:1.9;font-size:16px;display:none}
+.small{color:#5b6b82;font-size:14px;text-align:center}
+a.btn{display:block;text-align:center;background:#0f2040;color:#fff;text-decoration:none;border-radius:10px;padding:13px;margin-top:12px}
+footer{text-align:center;color:#5b6b82;padding:24px;font-size:14px}
+@media print{header,.card.form,.card.tools,footer{display:none}#out{display:block;border:0}}
+</style>
+</head>
+<body>
+<header><h1>हिंदी आवेदन पत्र बनाएं</h1><p>नाम भरें — तैयार आवेदन कॉपी या प्रिंट करें। बिल्कुल मुफ़्त।</p></header>
+<main>
+<div class="card form">
+<label>कौन सा आवेदन चाहिए?</label>
+<select id="type">
+<option value="chhutti">छुट्टी के लिए आवेदन (स्कूल/कॉलेज)</option>
+<option value="bimari">बीमारी की छुट्टी (ऑफ़िस/स्कूल)</option>
+<option value="bank">बैंक में आवेदन</option>
+<option value="principal">प्रधानाचार्य को आवेदन (फ़ीस माफ़ी)</option>
+<option value="naukri">नौकरी के लिए आवेदन</option>
+<option value="ration">राशन कार्ड के लिए आवेदन</option>
+<option value="bijli">बिजली बिल सुधार आवेदन</option>
+<option value="charitra">चरित्र प्रमाण पत्र आवेदन</option>
+</select>
+<label>आपका नाम</label><input id="name" placeholder="जैसे राहुल कुमार">
+<label>कक्षा / पद (यदि है)</label><input id="cls" placeholder="जैसे कक्षा 10-B">
+<label>स्कूल / ऑफ़िस / बैंक का नाम</label><input id="org" placeholder="जैसे राजकीय उच्च विद्यालय, पटना">
+<label>शहर / गाँव</label><input id="city" placeholder="जैसे पटना">
+<label>कारण (छुट्टी/काम की वजह)</label><input id="reason" placeholder="जैसे घर में शादी है">
+<label>कितने दिन की छुट्टी? (यदि छुट्टी है)</label><input id="days" placeholder="जैसे 3 दिन, 20 से 22 दिसंबर तक">
+<button onclick="make()">आवेदन बनाएं</button>
+</div>
+<div class="card"><div id="out"></div>
+<button class="alt" id="copyBtn" style="display:none" onclick="copyIt()">कॉपी करें</button>
+<button id="printBtn" style="display:none" onclick="window.print()">प्रिंट / PDF सेव करें</button>
+<p class="small">प्रिंट करते समय सिर्फ़ आवेदन छपेगा।</p></div>
+<div class="card tools"><h2>और मुफ़्त टूल्स</h2>
+<a class="btn" href="https://shanyamkumar9430.github.io/student-tools/">PDF Tool · Age Calculator · QR Code</a>
+<a class="btn" href="https://shanyamkumar9430.github.io/form-photo-resize/">Form Photo Resize 20KB/50KB</a>
+<a class="btn" href="https://shanyamkumar9430.github.io/ats-resume-checker/">ATS Resume Score Checker</a>
+</div>
+</main>
+<footer>Made by Shanyam Kumar · Free tools for students</footer>
+<script>
+function today(){const d=new Date();return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear()}
+function make(){
+ const t=document.getElementById('type').value;
+ const n=document.getElementById('name').value||'________';
+ const c=document.getElementById('cls').value||'________';
+ const o=document.getElementById('org').value||'________';
+ const city=document.getElementById('city').value||'________';
+ const r=document.getElementById('reason').value||'________';
+ const days=document.getElementById('days').value||'________';
+ const date=today(); let s='';
+ if(t==='chhutti'||t==='bimari'){
+  const subj=t==='chhutti'?'छुट्टी के लिए आवेदन':'बीमारी के कारण छुट्टी के लिए आवेदन';
+  s=`सेवा में,
+श्री प्रधानाचार्य महोदय,
+${o},
+${city}
+
+विषय: ${subj}
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, ${c} का छात्र/छात्रा हूँ। ${r} के कारण मुझे ${days} की छुट्टी की आवश्यकता है।
+
+अतः आपसे निवेदन है कि कृपया मुझे ${days} का अवकाश प्रदान करने की कृपा करें। मैं आपका सदा आभारी रहूँगा/रहूँगी।
+
+धन्यवाद।
+
+आपका आज्ञाकारी छात्र/छात्रा,
+नाम: ${n}
+कक्षा: ${c}
+दिनांक: ${date}`;
+ } else if(t==='bank'){
+  s=`सेवा में,
+शाखा प्रबंधक महोदय,
+${o},
+${city}
+
+विषय: खाते संबंधी आवेदन
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, आपकी शाखा का ग्राहक हूँ। ${r} के संबंध में मुझे आपकी सहायता की आवश्यकता है।
+
+अतः आपसे निवेदन है कि कृपया मेरे आवेदन पर उचित कार्यवाही करने की कृपा करें।
+
+धन्यवाद।
+
+भवदीय,
+नाम: ${n}
+दिनांक: ${date}`;
+ } else if(t==='principal'){
+  s=`सेवा में,
+श्री प्रधानाचार्य महोदय,
+${o},
+${city}
+
+विषय: फ़ीस माफ़ी के लिए आवेदन
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, ${c} का छात्र/छात्रा हूँ। ${r} के कारण मेरे परिवार की आर्थिक स्थिति ठीक नहीं है, जिसके कारण मैं फ़ीस जमा करने में असमर्थ हूँ।
+
+अतः आपसे निवेदन है कि कृपया मेरी फ़ीस माफ़ करने अथवा कम करने की कृपा करें, ताकि मेरी पढ़ाई जारी रह सके।
+
+धन्यवाद।
+
+आपका आज्ञाकारी छात्र/छात्रा,
+नाम: ${n}
+कक्षा: ${c}
+दिनांक: ${date}`;
+ } else if(t==='naukri'){
+  s=`सेवा में,
+प्रबंधक महोदय,
+${o},
+${city}
+
+विषय: ${c} पद के लिए आवेदन
+
+महोदय,
+सविनय निवेदन है कि मुझे ज्ञात हुआ है कि आपके यहाँ ${c} पद रिक्त है। मैं ${n} इस पद के लिए आवेदन करता/करती हूँ। ${r}
+
+यदि मुझे सेवा का अवसर प्रदान किया जाए तो मैं पूरी ईमानदारी और मेहनत से कार्य करूँगा/करूँगी।
+
+धन्यवाद।
+
+भवदीय,
+नाम: ${n}
+दिनांक: ${date}`;
+ } else if(t==='ration'){
+  s=`सेवा में,
+प्रखंड आपूर्ति पदाधिकारी महोदय,
+${city}
+
+विषय: नया राशन कार्ड बनाने के लिए आवेदन
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, ${city} का निवासी हूँ। ${r} के कारण मुझे नए राशन कार्ड की आवश्यकता है।
+
+अतः आपसे निवेदन है कि कृपया मेरा राशन कार्ड बनाने की कृपा करें।
+
+धन्यवाद।
+
+भवदीय,
+नाम: ${n}
+दिनांक: ${date}`;
+ } else if(t==='bijli'){
+  s=`सेवा में,
+कार्यपालक अभियंता महोदय,
+बिजली विभाग, ${city}
+
+विषय: बिजली बिल में सुधार के लिए आवेदन
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, ${city} का निवासी हूँ। मेरे बिजली बिल में ${r} की गलती है, जिसके कारण बिल अधिक आया है।
+
+अतः आपसे निवेदन है कि कृपया बिल की जाँच करके सुधार करने की कृपा करें।
+
+धन्यवाद।
+
+भवदीय,
+नाम: ${n}
+दिनांक: ${date}`;
+ } else {
+  s=`सेवा में,
+श्री प्रधानाचार्य महोदय,
+${o},
+${city}
+
+विषय: चरित्र प्रमाण पत्र के लिए आवेदन
+
+महोदय,
+सविनय निवेदन है कि मैं ${n}, ${c} का छात्र/छात्रा हूँ। मुझे ${r} के लिए चरित्र प्रमाण पत्र की आवश्यकता है।
+
+अतः आपसे निवेदन है कि कृपया मुझे चरित्र प्रमाण पत्र प्रदान करने की कृपा करें।
+
+धन्यवाद।
+
+आपका आज्ञाकारी छात्र/छात्रा,
+नाम: ${n}
+कक्षा: ${c}
+दिनांक: ${date}`;
+ }
+ const out=document.getElementById('out');out.textContent=s;out.style.display='block';
+ document.getElementById('copyBtn').style.display='block';
+ document.getElementById('printBtn').style.display='block';
+ out.scrollIntoView({behavior:'smooth'});
+}
+function copyIt(){navigator.clipboard.writeText(document.getElementById('out').textContent);alert('कॉपी हो गया!')}
+</script>
+</body>
+</html>
